@@ -1,0 +1,26 @@
+Ahmed Pro Ultimate Signals v1.1 CLEAN - Test Report
+
+py_compile: PASS
+unit tests return code: 0
+
+STDOUT:
+
+
+STDERR:
+test_dedupe_per_candle (test_signals.Tests.test_dedupe_per_candle) ... ok
+test_evaluation_has_scores (test_signals.Tests.test_evaluation_has_scores) ... ok
+test_indicators (test_signals.Tests.test_indicators) ... ok
+test_strength_labels (test_signals.Tests.test_strength_labels) ... ok
+test_no_standalone_bollinger_touch_messages (test_isolation.IsolationTests.test_no_standalone_bollinger_touch_messages) ... ok
+test_required_signal_titles_exist (test_isolation.IsolationTests.test_required_signal_titles_exist) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+
+
+Isolation check:
+- No standalone Bollinger Lower Touch message.
+- No standalone Bollinger Upper Touch message.
+- Required Golden/BUY/SELL/STRONG/ULTIMATE titles exist.

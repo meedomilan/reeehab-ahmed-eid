@@ -1,0 +1,18 @@
+Ahmed Pro Ultimate Signals v1.2 - Telegram Network Fix
+
+Checks completed:
+- Python syntax compile: PASS
+- Existing unit tests: PASS (4/4)
+- Dedicated Telegram aiohttp session: enabled
+- Telegram forced to IPv4: enabled
+- Telegram connection force_close: enabled
+- Telegram timeout extended to 90 seconds: enabled
+- Automatic retry on Timeout and network errors: enabled
+- Telegram 429 retry_after handling: enabled
+- Binance WebSocket base corrected to wss://fstream.binance.com/ws
+- Telegram token/chat id are NOT stored in files
+
+This build addresses Railway logs showing:
+[Telegram network] TimeoutError()
+
+Live Railway/Telegram network behavior cannot be fully tested locally because credentials are intentionally not embedded.

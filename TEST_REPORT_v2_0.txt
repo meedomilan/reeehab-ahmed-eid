@@ -1,0 +1,33 @@
+py_compile: PASS
+
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py", line 30820, in hydrate_crdt_from_proto
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+test_dedupe_per_candle (test_signals.Tests.test_dedupe_per_candle) ... ok
+test_evaluation_has_scores (test_signals.Tests.test_evaluation_has_scores) ... ok
+test_indicators (test_signals.Tests.test_indicators) ... ok
+test_strength_labels (test_signals.Tests.test_strength_labels) ... ok
+test_dedupe_same_event_same_candle (test_bollinger_architecture.ArchitectureTests.test_dedupe_same_event_same_candle) ... ok
+test_edge_state_fields (test_bollinger_architecture.ArchitectureTests.test_edge_state_fields) ... ok
+test_fifo_queue_like_bollinger (test_bollinger_architecture.ArchitectureTests.test_fifo_queue_like_bollinger) ... ok
+test_no_standalone_touch_titles (test_bollinger_architecture.ArchitectureTests.test_no_standalone_touch_titles) ... /mnt/data/Ahmed_Pro_Ultimate_Signals_v2_FINAL/test_bollinger_architecture.py:20: ResourceWarning: unclosed file <_io.TextIOWrapper name='main.py' mode='r' encoding='utf-8'>
+  source = open("main.py", encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_edge_state_defaults (test_final_stable.FinalStableTests.test_edge_state_defaults) ... ok
+test_event_dedupe (test_final_stable.FinalStableTests.test_event_dedupe) ... ok
+test_no_standalone_bollinger_alert_titles (test_final_stable.FinalStableTests.test_no_standalone_bollinger_alert_titles) ... ok
+test_sender_fifo (test_final_stable.FinalStableTests.test_sender_fifo) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK
